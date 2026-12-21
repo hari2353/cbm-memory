@@ -9,7 +9,7 @@ description = "Codebase + git graph memory (T01/T02): repos, commits, files, sym
 requires-python = ">=3.10"
 # <1.0 pinned: 1.x downloads grammars lazily at runtime (network at parse time
 # would break the uvx zero-setup path); 0.x bundles all grammars in the wheel.
-dependencies = ["mcp>=1.2", "requests>=2.31", "tree-sitter-language-pack>=0.7,<1.0"]
+dependencies = ["mcp>=1.2", "requests>=2.34.2", "tree-sitter-language-pack>=0.7,<1.0"]
 
 [project.scripts]
 # console script so `uvx --from git+https://github.com/hari2353/codebase-memory-mcp cbm-memory <repo>` works with zero setup
