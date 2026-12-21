@@ -16,7 +16,7 @@ dependencies = ["mcp>=1.2", "requests>=2.31", "tree-sitter-language-pack>=0.7,<1
 cbm-memory = "cbm_memory.mcp_server:main"
 
 [project.optional-dependencies]
-dev = ["pytest>=7"]
+dev = ["pytest>=9.2.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
